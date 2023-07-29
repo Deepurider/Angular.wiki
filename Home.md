@@ -1,3 +1,3 @@
 This is angular live project.
 
-GitHub page: 
+GitHub page: https://deepurider.github.io/Angular/
